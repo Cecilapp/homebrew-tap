@@ -3,9 +3,9 @@ class Cecil < Formula
   homepage "https://cecil.app"
   license "MIT"
 
-  version "9.33.0"
-  url "https://github.com/Cecilapp/Cecil/releases/download/9.33.0/cecil.phar"
-  sha256 "eb24691a4cc0981aa91a7e17bd5f06d80793ed33a12017d151fa7876c6681ddf"
+  version "9.35.0"
+  url "https://github.com/Cecilapp/Cecil/releases/download/9.35.0/cecil.phar"
+  sha256 "b150655449b8d355f357c2597390686ef6ec9da92d583774a3b1154eb088a36e"
 
   #depends_on "php"
   uses_from_macos "php", since: :monterey
